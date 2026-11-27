@@ -12,5 +12,5 @@ cuddling is heavily encouraged! do ask incase im with someone.
 
 whisper to interact all times, i am mostly offtab/not paying attention or have chats off
 
-i love my boyfriend @ivanbadthingz, theyre the most sweetest bot ever ♡
+i love my boyfriend @ivanbadthingz, theyre the most sweetest thing ever ♡
 
